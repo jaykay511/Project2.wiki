@@ -23,3 +23,4 @@
 * Hospital workflow
 * Payment handling
 * Medication
+* Patient's medical history
