@@ -5,6 +5,7 @@
 * Reminder before appointment
 * Follow-up scheduling
 * Feedback from patients
+* Appointment history
 
 ## Patient Workflow:
 * Patient create account (log-in and password)
